@@ -1,0 +1,19 @@
+[package]
+name = "doozip"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.6.0"
+blake3 = "1.8.9"
+chacha20poly1305 = "0.11.0"
+clap = { version = "4.6.10", features = ["derive"] }
+fastcdc = "5.0.0"
+getrandom = "0.4.4"
+rayon = "1.12.0"
+sysinfo = "0.40.5"
+walkdir = "2"
+xz2 = "0.1.7"
+zstd = { version = "0.14.6", features = ["zstdmt"] }
